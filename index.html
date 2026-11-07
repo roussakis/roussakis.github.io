@@ -185,6 +185,14 @@
             text-decoration: underline;
         }
 
+        .site-footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eaeaea;
+            font-size: 0.85rem;
+            color: #777;
+        }
+
         /* Responsive design for mobile */
         @media (max-width: 600px) {
             .profile-header {
@@ -205,17 +213,17 @@
             <h1>Giorgos Roussakis</h1>
             <h3>Research and Development Engineer, Foundation for Research and Technology Hellas (FORTH)</h3>
             <p>
-                Email: <a href="mailto:roussakis@ics.forth.gr">roussakis@ics.forth.gr</a>, <a href="mailto:grussakis1@gmail.com">grussakis1@gmail.com</a><br> 
-                You can find me in the Signal Processing Laboratory(SPL) at FORTH:</a><br>
-                N. Plastira 100, Vasilika Voutwn,</a><br>
-                GR-70013, Heraklion Crete, Greece </a><br>
+                Email: <a href="mailto:roussakis@ics.forth.gr" data-goatcounter-click="email-forth">roussakis@ics.forth.gr</a>, <a href="mailto:grussakis1@gmail.com" data-goatcounter-click="email-gmail">grussakis1@gmail.com</a><br>
+                You can find me in the Signal Processing Laboratory (SPL) at FORTH:<br>
+                N. Plastira 100, Vasilika Vouton,<br>
+                GR-70013, Heraklion Crete, Greece<br>
                 <!-- Location: Heraklion, Greece -->
             </p>
             <div class="profile-links">
-                <a href="CV.pdf">[Curriculum Vitae]</a>
-                <!-- <a href="https://github.com/roussakis">[GitHub]</a> -->
-                <a href="https://scholar.google.com/citations?user=8ejej-QAAAAJ&hl=en&authuser=1">[Google Scholar]</a>
-                <a href="https://www.linkedin.com/in/giorgos-roussakis-92535b360/">[LinkedIn]</a>
+                <a href="CV.pdf" data-goatcounter-click="cv-download">[Curriculum Vitae]</a>
+                <!-- <a href="https://github.com/roussakis" data-goatcounter-click="out-github">[GitHub]</a> -->
+                <a href="https://scholar.google.com/citations?user=8ejej-QAAAAJ&hl=en&authuser=1" data-goatcounter-click="out-scholar">[Google Scholar]</a>
+                <a href="https://www.linkedin.com/in/giorgos-roussakis-92535b360/" data-goatcounter-click="out-linkedin">[LinkedIn]</a>
             </div>
         </div>
     </header>
@@ -224,7 +232,7 @@
         <section id="about">
             <h2>About Me</h2>
             <p>
-                I am a Research and Development Engineer working on the TwinODIS project at the Institute of Computer Science at FORTH. I received my MSc in Computer Science from the University of Crete, where I had the privilege of being advised by Prof. <a href="https://www.cs.rhul.ac.uk/home/unac118/">Michail Fasoulakis</a>. During my master's, my thesis focused on developing and analyzing new algorithms for two-player zero-sum games. Prior to this, I completed my MEng in Electrical and Computer Engineering at the National Technical University of Athens where I am proud to be advised by <a href="http://www.softlab.ntua.gr/~fotakis/.">Dimitris Fotakis</a>.
+                I am a Research and Development Engineer working on the TwinODIS project at the Institute of Computer Science at FORTH. I received my MSc in Computer Science from the University of Crete, where I had the privilege of being advised by Prof. <a href="https://www.cs.rhul.ac.uk/home/unac118/">Michail Fasoulakis</a>. During my master's, my thesis focused on developing and analyzing new algorithms for two-player zero-sum games. Prior to this, I completed my MEng in Electrical and Computer Engineering at the National Technical University of Athens, where I was advised by <a href="http://www.softlab.ntua.gr/~fotakis/">Dimitris Fotakis</a>.
             </p>
             <p>
                 My research is driven by a broad interest in Algorithmic Game Theory, Optimization Theory, and Machine Learning. So far, I have spent most of my time analyzing how agents learn and converge in highly structured environments, like two-player zero-sum games. This has led me to explore topics like the last-iterate convergence properties of FLBR-MWU dynamics and descent-based approaches to the duality gap. However, my curiosity increasingly draws me to less structured, large-scale environments, and I am eager to explore how these game-theoretic dynamics translate to Reinforcement Learning.
@@ -248,7 +256,7 @@
                     </div>
                     <div class="pub-venue">International Joint Conference on Artificial Intelligence (IJCAI), 2025</div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2501.19138">[PDF]</a>
+                        <a href="https://arxiv.org/pdf/2501.19138" data-goatcounter-click="paper-ijcai25">[PDF]</a>
                         <!-- <a href="https://arxiv.org/pdf/2501.19138">[arXiv]</a> -->
                         <!-- <a href="#">[Code]</a> -->
                     </div>
@@ -258,7 +266,7 @@
                     <div class="pub-authors"><strong>Giorgos Roussakis</strong>, D. Thaens, T. Kers, R. Dekker, <a href = "https://sites.google.com/site/geotzag/"> G. Tzagkarakis </a> </div>
                     <div class="pub-venue">Hellenic Operational Research Society (HELORS), 2025</div>
                     <div class="pub-links">
-                        <a href="https://zenodo.org/records/19917467">[PDF]</a>
+                        <a href="https://zenodo.org/records/19917467" data-goatcounter-click="paper-helors25">[PDF]</a>
                     </div>
                 </li>
                 <li>
@@ -288,7 +296,17 @@
         </section>
     </main>
 
+    <footer class="site-footer">
+        <a href="privacy.html">Privacy</a> · This site uses cookieless, aggregate analytics.
+    </footer>
+
+    <!-- GoatCounter: page views + the same click events (data-goatcounter-click) -->
     <script data-goatcounter="https://roussakis.goatcounter.com/count"
-            async src="//gc.zgo.at/count.js"></script>
+            async src="https://gc.zgo.at/count.js"></script>
+
+    <!-- site-insights: network/organisation, tagged links, scroll and reading time.
+         Replace YOUR-SUBDOMAIN with your workers.dev subdomain after deploying. -->
+    <script src="track.js" defer
+            data-endpoint="https://site-insights.roussakis.workers.dev"></script>
 </body>
 </html>
